@@ -1,5 +1,7 @@
 # NyayaSetu - Justice with Dignity (DBT for PCR/PoA Acts)
 
+> **🏆 Smart India Hackathon 2025 Finals Project**
+
 A comprehensive digital platform for streamlined disbursement of relief funds to victims under Prevention of Atrocities Act and related legislations.
 
 ## Project Structure
@@ -87,7 +89,7 @@ The backend will run on `http://localhost:5000`
 
 ## 👥 Contributors
 
-This project was developed for Smart India Hackathon (SIH).
+Developed for **Smart India Hackathon 2025 Finals** - Grand Finale Project.
 
 ## 📄 License
 
