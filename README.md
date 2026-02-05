@@ -23,30 +23,6 @@ NyayaSetu-main/
 └── README.md          # This file
 ```
 
-## 🚀 Getting Started
-
-### Frontend Setup
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-The frontend will run on `http://localhost:5173`
-
-### Backend Setup (Placeholder)
-
-```bash
-cd backend
-npm install
-npm run dev
-```
-
-The backend will run on `http://localhost:5000`
-
-⚠️ **Note**: Backend is currently a placeholder structure. Implementation is pending.
-
 ## 📋 Features
 
 ### Implemented (Frontend)
@@ -90,7 +66,5 @@ The backend will run on `http://localhost:5000`
 ## 👥 Contributors
 
 Developed for **Smart India Hackathon 2025 Finals** - Grand Finale Project.
-
-## 📄 License
-
-ISC
+**Position : contributor(Avdhut Giri)**
+**Managing Repo: Invo-coder19**
